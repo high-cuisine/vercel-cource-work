@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photographer Alexander Sin</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Photographer Alexander Sin</h1>
+        <nav>
+            <ul>
+                <li><a href="#portfolio">Портфолио</a></li>
+                <li><a href="#about">Обо мне</a></li>
+                <li><a href="#contact">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <section id="portfolio">
+        <h2>Мои работы</h2>
+        <div class="slider" aria-label="Photo slideshow">
+            <div class="slides">
+                <div class="slide"><img src="images/photo1.jpg" alt="Photo 1"></div>
+                <div class="slide"><img src="images/photo2.jpg" alt="Photo 2"></div>
+                <div class="slide"><img src="images/photo3.jpg" alt="Photo 3"></div>
+                <div class="slide"><img src="images/photo4.jpg" alt="Photo 4"></div>
+                <div class="slide"><img src="images/photo5.jpg" alt="Photo 5"></div>
+                <div class="slide"><img src="images/photo6.jpg" alt="Photo 6"></div>
+                <div class="slide"><img src="images/photo7.jpg" alt="Photo 7"></div>
+                <div class="slide"><img src="images/photo8.jpg" alt="Photo 8"></div>
+                <div class="slide"><img src="images/photo9.jpg" alt="Photo 9"></div>
+                <div class="slide"><img src="images/photo10.jpg" alt="Photo 10"></div>
+            </div>
+            <button class="prev" aria-label="Previous slide">&#10094;</button>
+            <button class="next" aria-label="Next slide">&#10095;</button>
+        </div>
+    </section>
+    
+    <section id="about">
+        <h2 class="highlight">ЭСТЕТИКА И ЕСТЕСТВЕННОСТЬ МОМЕНТА</h2>
+        <p>Обо мне и моём творчестве</p>
+        <p>Запечатлеть неожиданные моменты, сделав их кинематографичными и искренними, передать атмосферу счастья, которая будет вдохновлять Вас долгие годы - моя главная задача. Вы получаете не просто фотографии, а эмоции, трепет и непринужденность в каждом кадре. Живу и работаю в Санкт-Петербурге, но часто выезжаю на съёмки в Москву, другие города России и за рубеж.</p>
+    </section>
+    
+    <section id="contact">
+        <h2>Контакты</h2>
+        <form id="contact-form">
+            <label for="name">Имя:</label>
+            <input type="text" id="name" name="name" required>
+            
+            <label for="email">Электронная почта:</label>
+            <input type="email" id="email" name="email" required>
+            
+            <label for="message">Сообщение:</label>
+            <textarea id="message" name="message" required></textarea>
+            
+            <button type="submit">Отправить</button>
+        </form>
+        <div class="social-media">
+            <a href="https://wa.me/+79291546394" target="_blank" aria-label="WhatsApp">WhatsApp</a>
+            <a href="https://t.me/ada_gold13" target="_blank" aria-label="Telegram">Telegram</a>
+            <a href="https://instagram.com/yourusername" target="_blank" aria-label="Instagram">Instagram</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Photographer Alexander Sin. All rights reserved.</p>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
+
+
+
